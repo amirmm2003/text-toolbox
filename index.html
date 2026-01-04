@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ویرایشگر متن ساده</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 پردازشگر متن ساده</h1>
+        
+        <textarea id="mainInput" placeholder="متن خود را اینجا بنویسید یا کپی کنید..."></textarea>
+        
+        <div class="stats-bar">
+            <div class="stat-item">تعداد کلمات: <span id="wordCount">0</span></div>
+            <div class="stat-item">تعداد حروف: <span id="charCount">0</span></div>
+        </div>
+
+        <div class="actions">
+            <button onclick="removeExtraSpaces()" class="btn-tool">حذف فاصله‌های اضافه</button>
+            <button onclick="reverseText()" class="btn-tool">برعکس کردن متن</button>
+            <button onclick="clearText()" class="btn-danger">پاک کردن همه</button>
+        </div>
+
+        <div class="storage-box">
+            <button onclick="saveToLocal()" class="btn-save">💾 ذخیره در حافظه سیستم</button>
+            <p id="saveStatus"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
